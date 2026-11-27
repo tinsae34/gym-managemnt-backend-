@@ -4,7 +4,7 @@ A robust, type-safe RESTful API for managing gym memberships, cash/digital payme
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Runtime & Language**: Node.js & TypeScript
 - **Framework**: Express.js

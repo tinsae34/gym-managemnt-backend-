@@ -1,4 +1,4 @@
-# 🏋️‍♂️ Gym Management API - Phase 1 MVP
+#  Gym Management API - Phase 1 MVP
 
 A robust, type-safe RESTful API for managing gym memberships, cash/digital payments, and automated QR code check-ins built with **Node.js**, **TypeScript**, **Express.js**, **PostgreSQL**, and **Prisma ORM**.
 
@@ -13,7 +13,7 @@ A robust, type-safe RESTful API for managing gym memberships, cash/digital payme
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 .
@@ -44,7 +44,7 @@ A robust, type-safe RESTful API for managing gym memberships, cash/digital payme
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Install Dependencies
 ```bash
@@ -76,7 +76,7 @@ The server will start at `http://localhost:5000`.
 
 ---
 
-## 📡 API Endpoints Reference
+## API Endpoints Reference
 
 All responses follow the standard response envelope:
 ```json
